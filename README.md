@@ -6,3 +6,6 @@ This repository holds an evidence explainer and a review paper on the rotation o
 - [Rotation-Research-Paper.md](Rotation-Research-Paper.md): review paper (Markdown)
 - [Rotation-Research-Paper.docx](Rotation-Research-Paper.docx): review paper (Word)
 - [milky-way-rotation-curve.png](milky-way-rotation-curve.png): Figure: Milky Way rotation curve used in the paper
+- [Rotation-Research-Paper.pdf](Rotation-Research-Paper.pdf): English paper (PDF)
+- [Rotation-Research-Paper-Urdu.docx](Rotation-Research-Paper-Urdu.docx) / [.pdf](Rotation-Research-Paper-Urdu.pdf) / [.md](Rotation-Research-Paper-Urdu.md): Urdu translation of the paper
+- [fonts/](fonts/): Noto Nastaliq Urdu font (SIL Open Font License), needed to view the Urdu Word file

@@ -6,7 +6,7 @@ date: "8 December 2026"
 
 ## Abstract
 
-The daily motion of the sky is consistent with either a rotating Earth or a rotating sky, so naked-eye observation cannot by itself settle which body turns. This review collects the measurements that do settle it, and extends the question to the Sun, the planets and other stars. For Earth, eight independent lines of evidence are examined: the Foucault pendulum and its sine-of-latitude law, Coriolis deflection of large-scale flows, the equatorial bulge and the latitude dependence of gravity, Sagnac ring laser gyroscopes, very long baseline interferometry (VLBI) against extragalactic radio sources, satellite dynamics and GPS, the sidereal–solar day difference, and imaging from deep space. Four of these require no reference to the sky. For the Sun, sunspot tracking, limb-to-limb Doppler shifts and helioseismology agree on a differential rotation of about 25 days at the equator and over 30 days near the poles. For the planets, radar Doppler spreading, feature tracking, magnetospheric radio periods and measured oblateness give periods from 9.9 hours (Jupiter) to 243 days retrograde (Venus). For stars, rotational line broadening, starspot photometry for 34,030 Kepler stars, interferometric imaging of oblate Altair, and the spin of pulsars establish rotation as a general property. The agreement of physically unrelated methods, together with conservation of angular momentum during gravitational collapse, makes rotation of all these bodies one of the most securely established facts in physical science.
+The daily motion of the sky is consistent with either a rotating Earth or a rotating sky, so naked-eye observation cannot by itself settle which body turns. This review collects the measurements that do settle it, and extends the question to the Sun, the planets and other stars. For Earth, eight independent lines of evidence are examined: the Foucault pendulum and its sine-of-latitude law, Coriolis deflection of large-scale flows, the equatorial bulge and the latitude dependence of gravity, Sagnac ring laser gyroscopes, very long baseline interferometry (VLBI) against extragalactic radio sources, satellite dynamics and GPS, the sidereal–solar day difference, and imaging from deep space. Four of these require no reference to the sky. For the Sun, sunspot tracking, limb-to-limb Doppler shifts and helioseismology agree on a differential rotation of about 25 days at the equator and over 30 days near the poles. For the planets, radar Doppler spreading, feature tracking, magnetospheric radio periods and measured oblateness give periods from 9.9 hours (Jupiter) to 243 days retrograde (Venus). For stars, rotational line broadening, starspot photometry for 34,030 Kepler stars, interferometric imaging of oblate Altair, and the spin of pulsars establish rotation as a general property. Galaxies rotate too: the Milky Way carries the Sun around its centre at 229 km/s, and its nearly flat rotation curve, like those of other spirals, is key evidence for dark matter. For the universe as a whole, Planck CMB data limit any global rotation to an extremely small value; recent models and galaxy-spin studies that suggest slow cosmic rotation are reviewed but remain unconfirmed. The agreement of physically unrelated methods, together with conservation of angular momentum during gravitational collapse, makes rotation of all these bodies one of the most securely established facts in physical science.
 
 ## 1. Introduction
 
@@ -14,7 +14,7 @@ Every observer sees the Sun, Moon and stars rise in the east and set in the west
 
 The distinction rests on a basic result of mechanics. Uniform straight-line motion cannot be detected from inside a closed laboratory, but rotation can, because a rotating frame is not inertial. In such a frame, free bodies show apparent Coriolis and centrifugal accelerations, light takes different times to circle a loop in opposite directions, and freely suspended oscillators and gyroscopes keep their orientation relative to the distant universe rather than to the ground. Each of these effects gives a test that can be performed without looking at the sky.
 
-This review has three aims. First, to set out the independent experimental and observational evidence that Earth rotates, with the magnitudes that have been measured. Second, to show that the same kinds of evidence establish rotation for the Sun, for each planet and for other stars. Third, to explain why rotation is the expected state of astronomical bodies. Section 2 describes how evidence was selected. Sections 3 to 6 treat Earth, the Sun, the planets and the stars in turn. Section 7 discusses the convergence of methods, the physical origin of rotation and the limits of the evidence, and Section 8 concludes.
+This review has three aims. First, to set out the independent experimental and observational evidence that Earth rotates, with the magnitudes that have been measured. Second, to show that the same kinds of evidence establish rotation for the Sun, for each planet and for other stars. Third, to explain why rotation is the expected state of astronomical bodies. Section 2 describes how evidence was selected. Sections 3 to 7 treat Earth, the Sun, the planets and moons, the stars and the galaxies in turn, with data tables for each. Section 8 examines whether the universe as a whole rotates. Section 9 discusses the convergence of methods, the physical origin of rotation and the limits of the evidence, and Section 10 concludes.
 
 ## 2. Methods of the review
 
@@ -132,6 +132,31 @@ Every planet in the Solar System has a measured rotation. Table 1 summarizes the
 
 **Magnetospheric periods.** For planets without a solid surface, cloud features move at latitude-dependent speeds. The periodic modulation of radio emission by the rotating magnetic field, which is anchored in the deep interior, gives the bulk rotation period (System III for Jupiter) [15].
 
+### 5.1 Rotation data for all planets, the Moon and Pluto
+
+Table 2 gives the rotation of every planet, the Moon and the dwarf planet Pluto from the NASA Planetary Fact Sheet [22]. Negative periods mark retrograde rotation. Equatorial speed is computed here as π × diameter ÷ sidereal period.
+
+**Table 2.** Rotation of the planets, the Moon and Pluto. Source: NASA NSSDC Planetary Fact Sheet [22]; equatorial speed computed.
+
+| Body | Diameter (km) | Sidereal rotation (h) | Length of solar day (h) | Axial tilt (°) | Equatorial speed (km/h) |
+| --- | --- | --- | --- | --- | --- |
+| Mercury | 4,879 | 1,407.6 | 4,222.6 | 0.034 | 10.9 |
+| Venus | 12,104 | −5,832.5 | 2,802.0 | 177.4 | 6.5 |
+| Earth | 12,756 | 23.9 | 24.0 | 23.4 | 1,674 |
+| Moon | 3,475 | 655.7 | 708.7 | 6.7 | 16.7 |
+| Mars | 6,792 | 24.6 | 24.7 | 25.2 | 867 |
+| Jupiter | 142,984 | 9.9 | 9.9 | 3.1 | 45,300 |
+| Saturn | 120,536 | 10.7 | 10.7 | 26.7 | 35,500 |
+| Uranus | 51,118 | −17.2 | 17.2 | 97.8 | 9,300 |
+| Neptune | 49,528 | 16.1 | 16.1 | 28.3 | 9,700 |
+| Pluto | 2,376 | −153.3 | 153.3 | 119.5 | 49 |
+
+Three patterns stand out. The giant planets spin fastest, all in under 18 hours, and are the most flattened. Venus, Uranus and Pluto rotate retrograde (axial tilts above 90°). Mercury's solar day (176 Earth days) is three times its sidereal rotation and twice its 88-day year, a direct consequence of its 3:2 spin–orbit resonance.
+
+### 5.2 Moons and tidal locking
+
+The Moon's sidereal rotation (655.7 h, 27.3 days) equals its orbital period [22], so it keeps one face toward Earth. This synchronous rotation is itself proof of rotation: a moon that did not rotate at all would show every side to Earth over one orbit. The large moons of Jupiter (Io, Europa, Ganymede, Callisto), Saturn's Titan, Neptune's Triton and Pluto's moon Charon are also synchronous, the end state of tidal friction. Pluto and Charon are mutually locked, each turning once every 6.4 days. Saturn's moon Hyperion is the known exception, tumbling chaotically. These moon facts are standard results of spacecraft and telescopic observation and were not separately checked for this review.
+
 ## 6. Stellar rotation
 
 Most stars are unresolved point sources, yet stellar rotation is measured routinely by four methods.
@@ -152,25 +177,83 @@ Long-baseline optical interferometry resolves the nearest bright stars. Using th
 
 Pulsars, discovered in 1967 [18], were identified as rotating, magnetized neutron stars [19]. Their pulse periods range from milliseconds to seconds, are extremely stable and lengthen slowly as rotational energy is radiated. The Crab Pulsar rotates about 30 times per second [20]. The combination of short, stable periods and gradual spin-down excludes pulsation or orbital explanations and requires rotation of a compact object.
 
-## 7. Discussion
+### 6.5 Rotation data for selected stars and pulsars
 
-### 7.1 Convergence of independent methods
+**Table 3.** Measured rotation of selected stars and stellar remnants, from slowest to fastest.
+
+| Object | Type | Method | Rotation | Key figure |
+| --- | --- | --- | --- | --- |
+| Sun | G2 dwarf | Sunspots, Doppler, helioseismology | about 25 d (equator), over 30 d (poles) | Equatorial speed about 2 km/s [10] |
+| Kepler Sun-like stars (34,030) | F, G, K, M dwarfs | Starspot modulation | 0.2 to 70 d | 25.6% of targets show a period [16] |
+| Altair | A7 main sequence | Interferometric imaging (CHARA) | about 90% of break-up rate | Equator 22% wider than pole-to-pole; poles about 1,800 K hotter [17] |
+| Vega | A0 main sequence, seen pole-on | Interferometry and spectroscopy | about 12.5 h | Low projected speed despite fast spin [28] |
+| Regulus | B8 subgiant | Interferometry (CHARA) | about 15.9 h | Equatorial speed about 317 km/s [29] |
+| Achernar | B6 main sequence | Interferometry (VLTI) | near break-up | Equatorial radius about 1.56 × polar radius, the flattest star then measured [30] |
+| Crab Pulsar | Neutron star | Radio and optical pulse timing | about 30 rotations per second | Period 33 ms, slowing steadily [20] |
+| PSR J1748−2446ad | Millisecond pulsar | Radio pulse timing | 716 rotations per second | Fastest-spinning star known; equator moving at about a quarter of light speed [31] |
+
+## 7. Galactic rotation
+
+Whole galaxies rotate. Spiral galaxies are rotating disks of stars and gas, and their rotation is measured from Doppler shifts of starlight and of the 21 cm radio line of hydrogen gas, both of which show one side of a disk approaching and the other receding.
+
+### 7.1 The Milky Way
+
+The Sun and nearby stars orbit the Galactic centre. Using Gaia and spectroscopic data for about 23,000 red giant stars, Eilers et al. measured a circular velocity of 229.0 ± 0.2 km/s at the Sun's position, declining only gently, by 1.7 km/s per kpc, from 5 to 25 kpc from the centre [23]. At the Sun's distance of about 8.1 kpc (26,500 light years), this means one orbit takes about 220 million years.
+
+![Figure 1. Milky Way rotation curve. Measured curve: linear fit of Eilers et al. (2019) [23], 229.0 km/s at the Sun's distance of 8.122 kpc, falling 1.7 km/s per kpc, 5 to 25 kpc. Dashed curve: illustrative Keplerian fall-off scaled to the measured value at 5 kpc.](milky-way-rotation-curve.png)
+
+If most of the Galaxy's mass were concentrated near its centre, as most of its light is, orbital speeds would fall with distance the way planetary speeds fall with distance from the Sun (dashed curve). They do not: the measured curve stays nearly flat. This is one of the main lines of evidence for dark matter.
+
+### 7.2 Flat rotation curves in other galaxies
+
+In 1970 Vera Rubin and Kent Ford measured the rotation of the Andromeda galaxy (M31) and found that its rotation curve levelled off instead of falling. Their 1980 study of 21 spiral galaxies found all of them flat well beyond their bright centres, leading Rubin to conclude that non-luminous matter extends beyond the visible galaxy [24]. Radio measurements of hydrogen gas have since confirmed flat rotation curves for thousands of galaxies.
+
+Galactic rotation is therefore not just established but precisely mapped, and the details of the maps carry information about the unseen mass that galaxies contain.
+
+## 8. Does the universe as a whole rotate?
+
+Rotation of planets, stars and galaxies is measured; rotation of the universe as a whole is not. Current observations allow at most an extremely slow global rotation, and the question remains open at that level.
+
+### 8.1 Limits from the cosmic microwave background
+
+A rotating (or otherwise anisotropically expanding) universe would imprint characteristic patterns on the cosmic microwave background (CMB). Using Planck temperature and polarization data, Saadeh et al. tested the full range of such anisotropic models. They found the vorticity (rotation) mode limited to (σ_V/H)₀ < 4.7 × 10⁻¹¹ at 95% confidence, an order of magnitude tighter than earlier limits, and disfavoured anisotropic expansion overall by odds of 121,000 to 1 [25]. In plain terms, the universe expands the same way in every direction to very high precision, and any global rotation must be tiny.
+
+### 8.2 Recent proposals and claims
+
+Two lines of recent work keep the question alive.
+
+- **A slow-rotation model.** In 2025, Szapudi and colleagues (University of Hawaiʻi) proposed in *Monthly Notices of the Royal Astronomical Society* that adding a very small rotation to standard cosmology, about one turn every 500 billion years, could help reconcile the conflicting measurements of the expansion rate (the Hubble tension) without contradicting existing observations [26]. This is a theoretical model; no observation has detected such rotation.
+- **Galaxy spin asymmetry.** Lior Shamir classified the spin direction of 263 galaxies in the JWST Advanced Deep Extragalactic Survey (JADES) field and found about two-thirds rotating clockwise and one-third anticlockwise, where a random universe would give equal numbers [27]. He offered two explanations: a universe born rotating, or a bias in which the Milky Way's own rotation makes galaxies spinning one way appear brighter and so easier to detect [27]. The sample is small and the result has not been independently confirmed; earlier claims of this kind have been disputed by other groups.
+
+### 8.3 Assessment
+
+The evidence supports three statements of different strength:
+
+1. **Established by measurement**: Earth, the Moon, the Sun, every planet, tens of thousands of stars, pulsars and galaxies rotate.
+2. **Constrained by measurement**: any rotation of the universe as a whole is at most extremely slow, by the Planck CMB limits [25].
+3. **Proposed, not measured**: a very slow cosmic rotation [26] and a preferred galaxy spin direction [27] are hypotheses or disputed observations under test.
+
+"Rotation of the universe" is therefore best read as rotation of the bodies within it, which is universal, rather than rotation of the universe as a whole, which is not established.
+
+## 9. Discussion
+
+### 9.1 Convergence of independent methods
 
 The strength of the case lies less in any single experiment than in the agreement of methods with unrelated sources of error. For Earth, a mechanical oscillator (Section 3.1), an optical interferometer (3.4), the planet's figure and gravity field (3.3) and radio astrometry against quasars (3.5) all return the same angular velocity and axis. The first three are local and make no reference to the sky; the ring laser in particular measures absolute rotation in a closed underground laboratory to parts per billion [7]. A geostatic interpretation would need a separate, coincidental cause for each effect, each scaling with the sine of latitude and reversing at the equator exactly as rotation predicts.
 
 The same pattern holds beyond Earth. Solar rotation is measured identically by feature tracking, Doppler spectroscopy and helioseismology. Venus and Mercury were measured by radar through clouds and glare, and the results were later confirmed by spacecraft. For stars, spectroscopic broadening, photometric periodicity and direct interferometric images of oblate, gravity-darkened stars are mutually consistent.
 
-### 7.2 Physical origin of rotation
+### 9.2 Physical origin of rotation
 
 Rotation is the expected outcome of star and planet formation. A collapsing interstellar cloud carries net angular momentum from turbulence and galactic shear. Angular momentum L = Iω is conserved, so as the moment of inertia I falls during collapse, the angular velocity ω rises. The same conservation flattens infalling material into a protoplanetary disk, which explains why the planets orbit in nearly one plane and in the same sense, and why most of them spin in that sense. Exceptions such as the retrograde rotation of Venus and the large tilt of Uranus are attributed to later tidal evolution or large impacts. Extreme collapse of a stellar core to a radius of about 10 km produces the millisecond-to-second periods of pulsars. Over time, stars lose angular momentum through magnetized winds, which accounts for the slow rotation of old Sun-like stars [16].
 
-### 7.3 Limitations
+### 9.3 Limitations
 
 This review is narrative rather than systematic, and relies in part on secondary sources (agency pages and science news) for figures that originate in primary literature. Several historical statements (Richer's pendulum observation, early sunspot tracking and the role of DSCOVR imaging) are standard but were not checked against primary sources for this review. Rotation periods for Saturn and the ice giants remain less precise than for terrestrial planets because they lack solid surfaces. None of these limitations affects the main conclusion, which rests on several independent and precisely measured results.
 
-## 8. Conclusion
+## 10. Conclusion
 
-Earth's rotation, at 7.292 × 10⁻⁵ rad s⁻¹ from west to east, is established by at least eight independent lines of evidence, four of which detect rotation locally without any astronomical reference. The Sun, every planet that has been studied and tens of thousands of stars are likewise shown to rotate, by feature tracking, Doppler spectroscopy and radar, photometry, interferometric imaging and pulsar timing. These results agree with each other and with the physical expectation that conservation of angular momentum gives spin to bodies formed by gravitational collapse. Rotation is therefore not a model choice but a measured, general property of astronomical bodies.
+Earth's rotation, at 7.292 × 10⁻⁵ rad s⁻¹ from west to east, is established by at least eight independent lines of evidence, four of which detect rotation locally without any astronomical reference. The Sun, every planet, the major moons, tens of thousands of stars and spiral galaxies including our own are likewise shown to rotate, by feature tracking, Doppler spectroscopy and radar, photometry, interferometric imaging, pulsar timing and galactic kinematics. Rotation of the universe as a whole, by contrast, is tightly limited by the cosmic microwave background and is not established. These results agree with each other and with the physical expectation that conservation of angular momentum gives spin to bodies formed by gravitational collapse. Rotation is therefore not a model choice but a measured, general property of astronomical bodies.
 
 Future improvements in ring laser sensitivity by about one order of magnitude would allow tests of general-relativistic frame dragging at Earth's surface [7], and continued asteroseismology and interferometry will extend measurements of internal and surface rotation to many more stars.
 
@@ -199,3 +282,13 @@ Linked items were opened and checked for this review. Unlinked items are standar
 19. T. Gold, "Rotating neutron stars as the origin of the pulsating radio sources," *Nature*, vol. 218, pp. 731–732, 1968.
 20. NASA, "[APOD 2021 February 9: Flashes of the Crab Pulsar](https://science.nasa.gov/image-article/apod-2021-february-9-flashes-of-the-crab-pulsar/)."
 21. G. Sagnac, "L'éther lumineux démontré par l'effet du vent relatif d'éther dans un interféromètre en rotation uniforme," *Comptes Rendus de l'Académie des Sciences*, vol. 157, pp. 708–710, 1913.
+22. NASA Space Science Data Coordinated Archive, "[Planetary Fact Sheet – Metric](https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html)," accessed 8 Dec 2026.
+23. C. Eilers, D. W. Hogg, H.-W. Rix and M. K. Ness, "[The circular velocity curve of the Milky Way from 5 to 25 kpc](https://arxiv.org/abs/1810.09466/)," *Astrophysical Journal*, vol. 871, 120, 2019.
+24. American Physical Society, "[Vera Rubin's paper on dark matter](https://www.aps.org/apsnews/2023/05/vera-rubin-paper-dark-matter)," *APS News*, This Month in Physics History, 2023; V. C. Rubin and W. K. Ford, *Astrophysical Journal*, vol. 159, p. 379, 1970.
+25. D. Saadeh, S. M. Feeney, A. Pontzen, H. V. Peiris and J. D. McEwen, "[How isotropic is the Universe?](https://arxiv.org/abs/1605.07178)," *Physical Review Letters*, vol. 117, 131302, 2016.
+26. University of Hawaiʻi, "[UH astronomer finds the universe could be spinning](https://www.hawaii.edu/news/2025/04/14/universe-could-be-spinning/)," news release, 14 Apr 2025, reporting I. Szapudi et al., *Monthly Notices of the Royal Astronomical Society* (2025).
+27. Kansas State University, "[K-State researcher's study makes puzzling observation about Milky Way, deep space galaxies' rotations](https://www.k-state.edu/news/articles/2025/03/lior-shamir-james-webb-space-telescope-spinning-galaxies.html)," news release, Mar 2025, reporting L. Shamir, *Monthly Notices of the Royal Astronomical Society*, vol. 538, p. 76, 2025.
+28. D. M. Peterson et al., "Vega is a rapidly rotating star," *Nature*, vol. 440, pp. 896–899, 2006.
+29. H. A. McAlister et al., "First results from the CHARA Array. I. An interferometric and spectroscopic study of the fast rotator α Leonis (Regulus)," *Astrophysical Journal*, vol. 628, pp. 439–452, 2005.
+30. A. Domiciano de Souza et al., "The spinning-top Be star Achernar from VLTI-VINCI," *Astronomy & Astrophysics*, vol. 407, pp. L47–L50, 2003.
+31. J. W. T. Hessels et al., "A radio pulsar spinning at 716 Hz," *Science*, vol. 311, pp. 1901–1904, 2006.

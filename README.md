@@ -26,6 +26,9 @@ This repository holds an evidence explainer and a review paper on the rotation o
 - [Formation-of-Nebulae.docx](Formation-of-Nebulae.docx) / [.pdf](Formation-of-Nebulae.pdf) / [.md](Formation-of-Nebulae.md): separate review paper on how nebulae form, from star-forming clouds to planetary nebulae and supernova remnants
 - [Formation-of-Nebulae-Urdu.docx](Formation-of-Nebulae-Urdu.docx) / [.pdf](Formation-of-Nebulae-Urdu.pdf) / [.md](Formation-of-Nebulae-Urdu.md): Urdu translation of the nebulae paper
 - [Formation-of-Nebulae-Arabic.docx](Formation-of-Nebulae-Arabic.docx) / [.pdf](Formation-of-Nebulae-Arabic.pdf) / [.md](Formation-of-Nebulae-Arabic.md): Arabic translation of the nebulae paper
+- [Formation-of-Comets.docx](Formation-of-Comets.docx) / [.pdf](Formation-of-Comets.pdf) / [.md](Formation-of-Comets.md): separate review paper on how comets formed, from the outer solar nebula to the Kuiper belt and Oort cloud
+- [Formation-of-Comets-Urdu.docx](Formation-of-Comets-Urdu.docx) / [.pdf](Formation-of-Comets-Urdu.pdf) / [.md](Formation-of-Comets-Urdu.md): Urdu translation of the comets paper
+- [Formation-of-Comets-Arabic.docx](Formation-of-Comets-Arabic.docx) / [.pdf](Formation-of-Comets-Arabic.pdf) / [.md](Formation-of-Comets-Arabic.md): Arabic translation of the comets paper
 - [Formation-of-Universe-Sun-Earth-Moon-English.docx](Formation-of-Universe-Sun-Earth-Moon-English.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-English.pdf): current English research paper on the formation of the universe, Sun, Earth and Moon
 - [Formation-of-Universe-Sun-Earth-Moon-Urdu.docx](Formation-of-Universe-Sun-Earth-Moon-Urdu.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Urdu.pdf): Urdu translation of the current formation paper
 - [Formation-of-Universe-Sun-Earth-Moon-Arabic.docx](Formation-of-Universe-Sun-Earth-Moon-Arabic.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Arabic.pdf): Arabic translation of the current formation paper

@@ -32,6 +32,9 @@ This repository holds an evidence explainer and a review paper on the rotation o
 - [Formation-of-Asteroids.docx](Formation-of-Asteroids.docx) / [.pdf](Formation-of-Asteroids.pdf) / [.md](Formation-of-Asteroids.md): separate review paper on how asteroids formed and why the main belt never became a planet
 - [Formation-of-Asteroids-Urdu.docx](Formation-of-Asteroids-Urdu.docx) / [.pdf](Formation-of-Asteroids-Urdu.pdf) / [.md](Formation-of-Asteroids-Urdu.md): Urdu translation of the asteroids paper
 - [Formation-of-Asteroids-Arabic.docx](Formation-of-Asteroids-Arabic.docx) / [.pdf](Formation-of-Asteroids-Arabic.pdf) / [.md](Formation-of-Asteroids-Arabic.md): Arabic translation of the asteroids paper
+- [Formation-of-Moons.docx](Formation-of-Moons.docx) / [.pdf](Formation-of-Moons.pdf) / [.md](Formation-of-Moons.md): separate review paper on how the moons of the Solar System formed and how tides changed them
+- [Formation-of-Moons-Urdu.docx](Formation-of-Moons-Urdu.docx) / [.pdf](Formation-of-Moons-Urdu.pdf) / [.md](Formation-of-Moons-Urdu.md): Urdu translation of the moons paper
+- [Formation-of-Moons-Arabic.docx](Formation-of-Moons-Arabic.docx) / [.pdf](Formation-of-Moons-Arabic.pdf) / [.md](Formation-of-Moons-Arabic.md): Arabic translation of the moons paper
 - [Formation-of-Universe-Sun-Earth-Moon-English.docx](Formation-of-Universe-Sun-Earth-Moon-English.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-English.pdf): current English research paper on the formation of the universe, Sun, Earth and Moon
 - [Formation-of-Universe-Sun-Earth-Moon-Urdu.docx](Formation-of-Universe-Sun-Earth-Moon-Urdu.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Urdu.pdf): Urdu translation of the current formation paper
 - [Formation-of-Universe-Sun-Earth-Moon-Arabic.docx](Formation-of-Universe-Sun-Earth-Moon-Arabic.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Arabic.pdf): Arabic translation of the current formation paper

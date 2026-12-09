@@ -1,6 +1,6 @@
 # Rotation of Earth, Planets and Stars
 
-This repository holds an evidence explainer and a review paper on the rotation of Earth, the planets and stars.
+This repository holds an evidence explainer and a review paper on the rotation of Earth, the planets and stars. The paper also covers the measured figures of Earth's rotation and the cycles that follow from it: day and night, the seasons, the phases of the Moon, eclipses and tides.
 
 - [Proving-Earth-Planets-Stars-Rotate.md](Proving-Earth-Planets-Stars-Rotate.md): evidence explainer
 - [Rotation-Research-Paper.md](Rotation-Research-Paper.md): review paper (Markdown)

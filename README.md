@@ -15,4 +15,7 @@ This repository holds an evidence explainer and a review paper on the rotation o
 - [Formation-of-the-Stars.docx](Formation-of-the-Stars.docx) / [.pdf](Formation-of-the-Stars.pdf) / [.md](Formation-of-the-Stars.md): separate review paper on how stars form, from molecular clouds to the start of hydrogen fusion
 - [Formation-of-the-Stars-Urdu.docx](Formation-of-the-Stars-Urdu.docx) / [.pdf](Formation-of-the-Stars-Urdu.pdf) / [.md](Formation-of-the-Stars-Urdu.md): Urdu translation of the stars paper
 - [Formation-of-the-Stars-Arabic.docx](Formation-of-the-Stars-Arabic.docx) / [.pdf](Formation-of-the-Stars-Arabic.pdf) / [.md](Formation-of-the-Stars-Arabic.md): Arabic translation of the stars paper
+- [Formation-of-Universe-Sun-Earth-Moon-English.docx](Formation-of-Universe-Sun-Earth-Moon-English.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-English.pdf): current English research paper on the formation of the universe, Sun, Earth and Moon
+- [Formation-of-Universe-Sun-Earth-Moon-Urdu.docx](Formation-of-Universe-Sun-Earth-Moon-Urdu.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Urdu.pdf): Urdu translation of the current formation paper
+- [Formation-of-Universe-Sun-Earth-Moon-Arabic.docx](Formation-of-Universe-Sun-Earth-Moon-Arabic.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Arabic.pdf): Arabic translation of the current formation paper
 - [fonts/](fonts/): Noto Nastaliq Urdu font (SIL Open Font License), needed to view the Urdu Word file

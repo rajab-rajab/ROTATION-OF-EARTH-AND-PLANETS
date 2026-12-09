@@ -35,6 +35,9 @@ This repository holds an evidence explainer and a review paper on the rotation o
 - [Formation-of-Moons.docx](Formation-of-Moons.docx) / [.pdf](Formation-of-Moons.pdf) / [.md](Formation-of-Moons.md): separate review paper on how the moons of the Solar System formed and how tides changed them
 - [Formation-of-Moons-Urdu.docx](Formation-of-Moons-Urdu.docx) / [.pdf](Formation-of-Moons-Urdu.pdf) / [.md](Formation-of-Moons-Urdu.md): Urdu translation of the moons paper
 - [Formation-of-Moons-Arabic.docx](Formation-of-Moons-Arabic.docx) / [.pdf](Formation-of-Moons-Arabic.pdf) / [.md](Formation-of-Moons-Arabic.md): Arabic translation of the moons paper
+- [Formation-of-Rings.docx](Formation-of-Rings.docx) / [.pdf](Formation-of-Rings.pdf) / [.md](Formation-of-Rings.md): separate review paper on how planetary rings form, change and end, from Saturn's rings to rings around small bodies
+- [Formation-of-Rings-Urdu.docx](Formation-of-Rings-Urdu.docx) / [.pdf](Formation-of-Rings-Urdu.pdf) / [.md](Formation-of-Rings-Urdu.md): Urdu translation of the rings paper
+- [Formation-of-Rings-Arabic.docx](Formation-of-Rings-Arabic.docx) / [.pdf](Formation-of-Rings-Arabic.pdf) / [.md](Formation-of-Rings-Arabic.md): Arabic translation of the rings paper
 - [Formation-of-Universe-Sun-Earth-Moon-English.docx](Formation-of-Universe-Sun-Earth-Moon-English.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-English.pdf): current English research paper on the formation of the universe, Sun, Earth and Moon
 - [Formation-of-Universe-Sun-Earth-Moon-Urdu.docx](Formation-of-Universe-Sun-Earth-Moon-Urdu.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Urdu.pdf): Urdu translation of the current formation paper
 - [Formation-of-Universe-Sun-Earth-Moon-Arabic.docx](Formation-of-Universe-Sun-Earth-Moon-Arabic.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Arabic.pdf): Arabic translation of the current formation paper

@@ -9,4 +9,5 @@ This repository holds an evidence explainer and a review paper on the rotation o
 - [Rotation-Research-Paper.pdf](Rotation-Research-Paper.pdf): English paper (PDF)
 - [Rotation-Research-Paper-Urdu.docx](Rotation-Research-Paper-Urdu.docx) / [.pdf](Rotation-Research-Paper-Urdu.pdf) / [.md](Rotation-Research-Paper-Urdu.md): Urdu translation of the paper
 - [Formation-of-Earth-Sun-Moon-Universe.docx](Formation-of-Earth-Sun-Moon-Universe.docx) / [.pdf](Formation-of-Earth-Sun-Moon-Universe.pdf) / [.md](Formation-of-Earth-Sun-Moon-Universe.md): separate review paper on how the Earth, the Sun, the Moon and the universe formed
+- [Formation-of-Earth-Sun-Moon-Universe-Urdu.docx](Formation-of-Earth-Sun-Moon-Universe-Urdu.docx) / [.pdf](Formation-of-Earth-Sun-Moon-Universe-Urdu.pdf) / [.md](Formation-of-Earth-Sun-Moon-Universe-Urdu.md): Urdu translation of the formation paper
 - [fonts/](fonts/): Noto Nastaliq Urdu font (SIL Open Font License), needed to view the Urdu Word file

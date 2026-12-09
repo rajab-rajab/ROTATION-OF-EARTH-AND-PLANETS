@@ -19,7 +19,7 @@ The topics are presented in the order Earth, Sun, Moon and universe. In time, th
 | Time | Event | Section |
 | --- | --- | --- |
 | 13.787 billion years ago | Hot Big Bang; expansion of the universe begins [20] | 6 |
-| First few minutes | Formation of hydrogen, helium and lithium nuclei | 6.3 |
+| First few minutes | Formation of hydrogen, helium and lithium nuclei | 6.1 |
 | About 380,000 years after the Big Bang | Atoms form; the cosmic microwave background is released | 6.2 |
 | About 100–300 million years after the Big Bang | First stars and galaxies; the most distant galaxy confirmed so far is seen 280 million years after the Big Bang [25] | 6.4 |
 | About 4.6 billion years ago | A fragment of a molecular cloud collapses to form the Sun | 4.1 |

@@ -20,4 +20,12 @@ This repository holds an evidence explainer and a review paper on the rotation o
 - [Formation-of-Universe-Sun-Earth-Moon-English.docx](Formation-of-Universe-Sun-Earth-Moon-English.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-English.pdf): current English research paper on the formation of the universe, Sun, Earth and Moon
 - [Formation-of-Universe-Sun-Earth-Moon-Urdu.docx](Formation-of-Universe-Sun-Earth-Moon-Urdu.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Urdu.pdf): Urdu translation of the current formation paper
 - [Formation-of-Universe-Sun-Earth-Moon-Arabic.docx](Formation-of-Universe-Sun-Earth-Moon-Arabic.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Arabic.pdf): Arabic translation of the current formation paper
+- [Research Paper - Earth and Lunar Mechanics (English).pdf](Research%20Paper%20-%20Earth%20and%20Lunar%20Mechanics%20%28English%29.pdf) / [.md](research_paper_earth_and_lunar_mechanics_english.md): research paper on day and night, seasons, lunar phases, eclipses and tides
+- [Research Paper - Earth and Lunar Mechanics (Urdu).pdf](Research%20Paper%20-%20Earth%20and%20Lunar%20Mechanics%20%28Urdu%29.pdf) / [.md](research_paper_earth_and_lunar_mechanics_urdu.md): Urdu translation of the Earth and lunar mechanics paper
+- [Research Paper - Earth and Lunar Mechanics (Arabic).pdf](Research%20Paper%20-%20Earth%20and%20Lunar%20Mechanics%20%28Arabic%29.pdf) / [.md](research_paper_earth_and_lunar_mechanics_arabic.md): Arabic translation of the Earth and lunar mechanics paper
+- [earth_moon_sun_research_paper_urdu.docx](earth_moon_sun_research_paper_urdu.docx): Urdu paper on the Earth–Moon–Sun system (day and night, weather, the Moon, eclipses and tides)
+- [earth_moon_sun_research_paper_arabic.docx](earth_moon_sun_research_paper_arabic.docx): Arabic paper on the Earth–Moon–Sun system (day and night, weather, the Moon, eclipses and tides)
+- [earth_moon_weather_eclipses_tides_notes.txt](earth_moon_weather_eclipses_tides_notes.txt): notes on day and night, weather, the Moon, eclipses and tides
+- [RESEARCH PAPER ON DAY& NIGHT FORMAT.txt](RESEARCH%20PAPER%20ON%20DAY%26%20NIGHT%20FORMAT.txt): research paper outline on day and night and other natural phenomena
+- [arguments-rotation-of-earth-1.txt](arguments-rotation-of-earth-1.txt): question-and-answer notes on day and night, weather, Moon phases, eclipses and tides
 - [fonts/](fonts/): Noto Nastaliq Urdu font (SIL Open Font License), needed to view the Urdu Word file

@@ -29,6 +29,9 @@ This repository holds an evidence explainer and a review paper on the rotation o
 - [Formation-of-Comets.docx](Formation-of-Comets.docx) / [.pdf](Formation-of-Comets.pdf) / [.md](Formation-of-Comets.md): separate review paper on how comets formed, from the outer solar nebula to the Kuiper belt and Oort cloud
 - [Formation-of-Comets-Urdu.docx](Formation-of-Comets-Urdu.docx) / [.pdf](Formation-of-Comets-Urdu.pdf) / [.md](Formation-of-Comets-Urdu.md): Urdu translation of the comets paper
 - [Formation-of-Comets-Arabic.docx](Formation-of-Comets-Arabic.docx) / [.pdf](Formation-of-Comets-Arabic.pdf) / [.md](Formation-of-Comets-Arabic.md): Arabic translation of the comets paper
+- [Formation-of-Asteroids.docx](Formation-of-Asteroids.docx) / [.pdf](Formation-of-Asteroids.pdf) / [.md](Formation-of-Asteroids.md): separate review paper on how asteroids formed and why the main belt never became a planet
+- [Formation-of-Asteroids-Urdu.docx](Formation-of-Asteroids-Urdu.docx) / [.pdf](Formation-of-Asteroids-Urdu.pdf) / [.md](Formation-of-Asteroids-Urdu.md): Urdu translation of the asteroids paper
+- [Formation-of-Asteroids-Arabic.docx](Formation-of-Asteroids-Arabic.docx) / [.pdf](Formation-of-Asteroids-Arabic.pdf) / [.md](Formation-of-Asteroids-Arabic.md): Arabic translation of the asteroids paper
 - [Formation-of-Universe-Sun-Earth-Moon-English.docx](Formation-of-Universe-Sun-Earth-Moon-English.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-English.pdf): current English research paper on the formation of the universe, Sun, Earth and Moon
 - [Formation-of-Universe-Sun-Earth-Moon-Urdu.docx](Formation-of-Universe-Sun-Earth-Moon-Urdu.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Urdu.pdf): Urdu translation of the current formation paper
 - [Formation-of-Universe-Sun-Earth-Moon-Arabic.docx](Formation-of-Universe-Sun-Earth-Moon-Arabic.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Arabic.pdf): Arabic translation of the current formation paper

@@ -23,6 +23,9 @@ This repository holds an evidence explainer and a review paper on the rotation o
 - [Formation-of-Black-Holes.docx](Formation-of-Black-Holes.docx) / [.pdf](Formation-of-Black-Holes.pdf) / [.md](Formation-of-Black-Holes.md): separate review paper on how black holes form
 - [Formation-of-Black-Holes-Urdu.docx](Formation-of-Black-Holes-Urdu.docx) / [.pdf](Formation-of-Black-Holes-Urdu.pdf) / [.md](Formation-of-Black-Holes-Urdu.md): Urdu translation of the black holes paper
 - [Formation-of-Black-Holes-Arabic.docx](Formation-of-Black-Holes-Arabic.docx) / [.pdf](Formation-of-Black-Holes-Arabic.pdf) / [.md](Formation-of-Black-Holes-Arabic.md): Arabic translation of the black holes paper
+- [Formation-of-Nebulae.docx](Formation-of-Nebulae.docx) / [.pdf](Formation-of-Nebulae.pdf) / [.md](Formation-of-Nebulae.md): separate review paper on how nebulae form, from star-forming clouds to planetary nebulae and supernova remnants
+- [Formation-of-Nebulae-Urdu.docx](Formation-of-Nebulae-Urdu.docx) / [.pdf](Formation-of-Nebulae-Urdu.pdf) / [.md](Formation-of-Nebulae-Urdu.md): Urdu translation of the nebulae paper
+- [Formation-of-Nebulae-Arabic.docx](Formation-of-Nebulae-Arabic.docx) / [.pdf](Formation-of-Nebulae-Arabic.pdf) / [.md](Formation-of-Nebulae-Arabic.md): Arabic translation of the nebulae paper
 - [Formation-of-Universe-Sun-Earth-Moon-English.docx](Formation-of-Universe-Sun-Earth-Moon-English.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-English.pdf): current English research paper on the formation of the universe, Sun, Earth and Moon
 - [Formation-of-Universe-Sun-Earth-Moon-Urdu.docx](Formation-of-Universe-Sun-Earth-Moon-Urdu.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Urdu.pdf): Urdu translation of the current formation paper
 - [Formation-of-Universe-Sun-Earth-Moon-Arabic.docx](Formation-of-Universe-Sun-Earth-Moon-Arabic.docx) / [.pdf](Formation-of-Universe-Sun-Earth-Moon-Arabic.pdf): Arabic translation of the current formation paper

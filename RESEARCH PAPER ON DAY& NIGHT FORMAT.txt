@@ -1,0 +1,546 @@
+RESEARCH PAPER ON DAY& NIGHT FORMATION AND OTHER NATURAL PHENOMINON
+# Earth–Moon–Sun Systems: Day and Night, Weather, Moon Phases, Eclipses, and Tides
+
+**Name:** ____________________  
+**Class:** ____________________  
+**Subject:** Earth and Space Science  
+**Date:** ____________________
+
+## Abstract
+
+The Earth, Moon, and Sun interact through rotation, revolution, gravity, sunlight, and atmospheric processes. These interactions produce many familiar natural phenomena, including day and night, changing weather, the phases of the Moon, solar and lunar eclipses, and ocean tides. Day and night result mainly from Earth’s rotation on its axis. Weather changes because the Sun heats Earth’s surface unevenly, producing differences in temperature, air pressure, wind, humidity, clouds, and precipitation. The Moon rotates on its axis at the same rate that it revolves around Earth, which causes nearly the same side of the Moon to face Earth. A full moon occurs when the side of the Moon visible from Earth is fully illuminated by sunlight. Eclipses occur when the Sun, Earth, and Moon become aligned and one object passes through the shadow of another. Tides are mainly caused by the gravitational forces of the Moon and Sun, combined with Earth’s rotation and the shape of ocean basins. Understanding these processes explains many important patterns in Earth’s environment and demonstrates how connected the Earth–Moon–Sun system is.
+
+**Keywords:** Earth’s rotation, weather, Moon phases, full moon, solar eclipse, lunar eclipse, tides, gravity
+
+---
+
+## 1. Introduction
+
+Earth is a dynamic planet whose daily and seasonal conditions are influenced by movements in space and processes within its atmosphere and oceans. The Sun provides almost all of the energy that drives Earth’s climate and weather systems. Earth rotates on its axis and revolves around the Sun, while the Moon rotates and revolves around Earth. Gravity connects these bodies and controls many of their movements.
+
+Five important natural phenomena demonstrate these relationships:
+
+1. The formation of day and night  
+2. Changes in weather  
+3. The Moon’s rotation and the formation of a full moon  
+4. The formation of solar and lunar eclipses  
+5. The formation of tides in the sea  
+
+These phenomena are sometimes explained separately, but they are closely related. For example, Earth’s rotation causes day and night, affects wind direction, and helps determine the timing of tides. The Moon’s orbit produces its phases, and particular phases are necessary for eclipses and spring tides. This paper explains each phenomenon scientifically and shows how the movements of Earth, the Moon, and the Sun produce observable effects.
+
+---
+
+## 2. Objectives of the Study
+
+The objectives of this research paper are to:
+
+- Explain how Earth’s rotation produces day and night.
+- Describe the main causes of changing weather on Earth.
+- Explain the difference between the Moon’s rotation and revolution.
+- Describe the formation of the full moon.
+- Explain the formation and types of solar and lunar eclipses.
+- Describe how the gravitational forces of the Moon and Sun produce tides.
+- Explain the importance of these natural processes in everyday life and the environment.
+
+---
+
+## 3. Methodology
+
+This paper is a scientific literature review. Information was gathered from educational and scientific resources published by NASA, the National Oceanic and Atmospheric Administration (NOAA), and the National Weather Service. These organizations use astronomical observations, satellite measurements, atmospheric science, oceanographic data, and mathematical models to explain Earth and space phenomena.
+
+The explanations in this paper are written in an educational form, while the scientific principles are based on established information from space science, meteorology, and oceanography.
+
+---
+
+# 4. Formation of Day and Night on Earth
+
+## 4.1 Earth’s axis and rotation
+
+Earth rotates around an imaginary line called its axis. This axis passes through the North Pole and South Pole. Earth rotates from west to east.
+
+One complete rotation takes approximately 24 hours. This period is called a solar day. Earth’s rotation is responsible for the regular cycle of daylight and darkness. NASA explains that as Earth spins, most places on the planet experience day and night approximately once every 24 hours [NASA, *What Is Earth?*](https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth/).
+
+## 4.2 How daylight is produced
+
+The Sun produces light that travels through space and illuminates Earth. At any moment, approximately half of Earth is receiving sunlight while the other half is facing away from the Sun.
+
+- The side facing the Sun experiences day.
+- The side facing away from the Sun experiences night.
+
+As Earth rotates, a location moves from the dark side into sunlight. This produces sunrise. Later, the same location moves out of sunlight and experiences sunset.
+
+The Sun therefore appears to move across the sky from east to west, although this apparent movement is mainly caused by Earth rotating from west to east.
+
+## 4.3 Sunrise, sunset, and twilight
+
+Sunrise occurs when the upper edge of the Sun appears above the horizon. Sunset occurs when it disappears below the horizon.
+
+There is also a period of partial light before sunrise and after sunset called twilight. Twilight occurs because Earth’s atmosphere scatters sunlight even when the Sun is slightly below the horizon.
+
+The three common stages of twilight are:
+
+- **Civil twilight:** enough light remains for many outdoor activities.
+- **Nautical twilight:** the horizon is still partly visible.
+- **Astronomical twilight:** the sky is nearly dark, but a small amount of sunlight remains.
+
+## 4.4 Why day and night are not always equal
+
+Day and night are not exactly the same length throughout the year. This is mainly because Earth’s axis is tilted approximately 23.5 degrees.
+
+As Earth revolves around the Sun, the Northern and Southern Hemispheres alternately tilt toward and away from the Sun.
+
+When a hemisphere is tilted toward the Sun:
+
+- It receives more direct sunlight.
+- It has longer days.
+- It experiences summer.
+
+When a hemisphere is tilted away from the Sun:
+
+- It receives less direct sunlight.
+- It has shorter days.
+- It experiences winter.
+
+The two hemispheres have opposite seasons. When it is summer in the Northern Hemisphere, it is generally winter in the Southern Hemisphere.
+
+Near the equinoxes, day and night are approximately equal. Near the poles, the tilt of Earth produces extremely long periods of daylight or darkness. This is why the polar regions can experience the midnight Sun during one part of the year and polar night during another.
+
+## 4.5 Rotation and revolution
+
+Rotation and revolution are different movements:
+
+- **Rotation** is Earth spinning on its axis and causes day and night.
+- **Revolution** is Earth traveling around the Sun and takes approximately 365¼ days.
+
+Earth’s tilted axis and revolution around the Sun produce the seasons, while Earth’s rotation produces the daily cycle of light and darkness.
+
+---
+
+# 5. Changes of Weather on Earth
+
+## 5.1 Definition of weather
+
+Weather is the condition of the atmosphere at a particular place and time. It includes:
+
+- Temperature
+- Air pressure
+- Wind speed and direction
+- Humidity
+- Cloud cover
+- Rainfall
+- Snowfall
+- Hail
+- Storms
+
+NOAA defines weather as the state of the atmosphere at a specific location and time. Temperature, moisture, cloudiness, and wind are important parts of weather [NOAA, *Weather and Atmosphere*](https://www.noaa.gov/education/resource-collections/weather-atmosphere).
+
+Weather can change within minutes, hours, or days. Climate, in contrast, describes average weather patterns over a much longer period.
+
+## 5.2 Unequal heating by the Sun
+
+The most important cause of weather is the unequal heating of Earth’s surface by the Sun.
+
+Earth is spherical, so sunlight does not fall equally everywhere. Near the equator, sunlight is more direct and concentrated. Near the poles, sunlight strikes the surface at a lower angle and spreads over a larger area.
+
+Consequently:
+
+- Equatorial regions generally receive more solar energy.
+- Polar regions generally receive less solar energy.
+- Land and water heat at different rates.
+- Dark surfaces absorb more energy than light surfaces.
+
+NASA describes Earth’s atmosphere and oceans as a heat engine that redistributes energy from warmer regions toward cooler regions through evaporation, convection, winds, rainfall, and ocean circulation [NASA, *Climate and Earth’s Energy Budget*](https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/).
+
+## 5.3 Temperature, air density, and pressure
+
+When air is heated, it expands, becomes less dense, and rises. When air cools, it becomes denser and sinks.
+
+Rising warm air creates lower pressure near the surface. Sinking cool air creates higher pressure.
+
+Air naturally moves from areas of higher pressure toward areas of lower pressure. This movement is called wind.
+
+The basic sequence is:
+
+1. The Sun heats Earth unevenly.
+2. Unequal heating creates temperature differences.
+3. Temperature differences create pressure differences.
+4. Pressure differences cause air to move.
+5. Moving air produces wind and helps change weather.
+
+## 5.4 The water cycle
+
+The water cycle is the continuous movement of water between Earth’s surface, the atmosphere, and underground storage.
+
+### Evaporation
+
+The Sun heats water in oceans, seas, lakes, and rivers. Some water changes from liquid into water vapor and enters the atmosphere.
+
+### Transpiration
+
+Plants release water vapor through tiny openings in their leaves. Evaporation and transpiration together are often called evapotranspiration.
+
+### Condensation
+
+As moist air rises, it usually becomes cooler. Water vapor changes into tiny liquid droplets or ice crystals. These droplets collect to form clouds.
+
+### Precipitation
+
+When cloud droplets or ice crystals become large and heavy enough, they fall to Earth as:
+
+- Rain
+- Snow
+- Sleet
+- Freezing rain
+- Hail
+
+### Collection and runoff
+
+Water returns to oceans, lakes, rivers, soil, and groundwater. The cycle then begins again.
+
+NASA states that the water cycle is powered by solar energy and includes evaporation, condensation, cloud formation, precipitation, runoff, and underground movement [NASA, *The Water Cycle*](https://science.nasa.gov/earth/earth-observatory/the-water-cycle/).
+
+## 5.5 Clouds and storms
+
+Clouds form when moist air rises and cools. Different types of clouds are associated with different weather conditions.
+
+- Thin, high clouds may indicate a change in weather.
+- Low, thick clouds often produce steady rain.
+- Tall clouds may produce thunderstorms, lightning, heavy rain, hail, and strong winds.
+
+Storms form when warm, moist air rises rapidly and interacts with cooler air. The release of heat during condensation can provide additional energy for storms.
+
+## 5.6 The effect of Earth’s rotation
+
+Earth’s rotation changes the direction of moving air and water through an effect called the Coriolis effect.
+
+In the Northern Hemisphere, moving air is deflected toward the right. In the Southern Hemisphere, it is deflected toward the left.
+
+This effect helps shape:
+
+- Global wind belts
+- Jet streams
+- Ocean currents
+- Cyclones
+- Hurricanes
+
+Earth’s rotation does not directly create all weather, but it strongly influences the movement and rotation of large weather systems.
+
+## 5.7 Mountains, oceans, and local weather
+
+Geography also changes weather.
+
+Mountains force moist air to rise. As the air rises and cools, clouds and precipitation may form. The side facing the prevailing wind may receive heavy rainfall, while the opposite side may be dry. This dry region is called a rain shadow.
+
+Oceans moderate temperature because water heats and cools slowly. Coastal areas often have milder temperatures than inland areas.
+
+Cities can also influence weather. Concrete, buildings, traffic, and limited vegetation can make urban areas warmer than surrounding rural areas. This is known as the urban heat-island effect.
+
+---
+
+# 6. The Moon’s Rotation and the Formation of a Full Moon
+
+## 6.1 Rotation and revolution of the Moon
+
+The Moon rotates on its axis and revolves around Earth.
+
+The Moon takes approximately 27.3 days to:
+
+- Rotate once on its axis
+- Complete one orbit around Earth
+
+Because these periods are equal, the same hemisphere of the Moon always faces Earth. This is called **synchronous rotation** or **tidal locking** [NASA, *Moon Facts*](https://science.nasa.gov/moon/facts/).
+
+The statement that “we always see the same side of the Moon” does not mean that the Moon does not rotate. If the Moon did not rotate, different sides would become visible as it traveled around Earth.
+
+## 6.2 The Moon does not produce its own light
+
+The Moon shines because it reflects sunlight. At any time, approximately half of the Moon is illuminated by the Sun. However, the amount of the illuminated side visible from Earth changes as the Moon moves around Earth.
+
+These changing appearances are called the phases of the Moon.
+
+## 6.3 The phases of the Moon
+
+The main phases are:
+
+1. New Moon  
+2. Waxing Crescent  
+3. First Quarter  
+4. Waxing Gibbous  
+5. Full Moon  
+6. Waning Gibbous  
+7. Last Quarter  
+8. Waning Crescent  
+
+“Waxing” means that the illuminated portion visible from Earth is increasing. “Waning” means that it is decreasing.
+
+## 6.4 Formation of a full moon
+
+A full moon occurs when the side of the Moon facing Earth is fully illuminated by the Sun.
+
+The approximate arrangement is:
+
+**Sun — Earth — Moon**
+
+At this time:
+
+- Earth is approximately between the Sun and Moon.
+- The Moon’s Earth-facing hemisphere receives sunlight.
+- The Moon appears as a bright circular disk.
+- The Moon generally rises near sunset and sets near sunrise.
+
+NASA explains that the Moon’s phases are caused by changing illumination as the Moon orbits Earth. During a full moon, the hemisphere visible from Earth is fully illuminated [NASA, *Moon Facts*](https://science.nasa.gov/moon/facts/).
+
+## 6.5 The lunar month
+
+The Moon completes an orbit around Earth in approximately 27.3 days relative to the stars. However, the time from one full moon to the next is approximately 29.5 days. This longer period is called the synodic month because Earth is also moving around the Sun.
+
+A full moon occurs approximately once every 29.5 days, although the exact date and time vary.
+
+## 6.6 Full moon and lunar eclipse
+
+Every lunar eclipse occurs during a full moon, but not every full moon produces a lunar eclipse. This is because the Moon’s orbit is tilted by approximately 5 degrees compared with Earth’s orbital plane. During most full moons, the Moon passes above or below Earth’s shadow.
+
+---
+
+# 7. Formation of Solar and Lunar Eclipses
+
+An eclipse occurs when one astronomical object passes into the shadow of another. The three bodies involved are the Sun, Earth, and Moon.
+
+## 7.1 Solar eclipse
+
+A solar eclipse occurs when the Moon passes between the Sun and Earth.
+
+The alignment is:
+
+**Sun — Moon — Earth**
+
+The Moon blocks all or part of the Sun’s light from reaching a region of Earth. A solar eclipse can occur only during a new moon.
+
+NASA explains that the Moon’s shadow contains a dark inner region called the umbra and a lighter outer region called the penumbra [NASA, *Why Do Eclipses Happen?*](https://science.nasa.gov/eclipses/geometry/).
+
+### Total solar eclipse
+
+A total solar eclipse occurs when the Moon completely covers the bright surface of the Sun for observers within the Moon’s umbra.
+
+During totality:
+
+- Daylight becomes very dim.
+- The Sun’s corona may become visible.
+- The temperature may fall briefly.
+- The event is visible only along a narrow path on Earth.
+
+### Partial solar eclipse
+
+A partial solar eclipse occurs when the observer is in the Moon’s penumbra. Only part of the Sun is covered.
+
+### Annular solar eclipse
+
+An annular eclipse occurs when the Moon passes in front of the Sun but appears slightly smaller than the Sun. A bright ring of sunlight remains visible around the Moon. This is commonly called a “ring of fire” eclipse.
+
+### Hybrid solar eclipse
+
+A hybrid eclipse is rare. It may appear total from some locations and annular from others because of Earth’s curvature and the changing distance between the Moon and observers.
+
+## 7.2 Lunar eclipse
+
+A lunar eclipse occurs when Earth passes between the Sun and Moon.
+
+The alignment is:
+
+**Sun — Earth — Moon**
+
+Earth blocks sunlight from reaching the Moon, and the Moon passes through Earth’s shadow. A lunar eclipse can occur only during a full moon.
+
+### Total lunar eclipse
+
+A total lunar eclipse occurs when the entire Moon passes through Earth’s umbra.
+
+The Moon may appear red or orange because sunlight passes through Earth’s atmosphere before reaching the Moon. Blue light is scattered more strongly, while red and orange light pass through the atmosphere more effectively [NASA, *Eclipses and the Moon*](https://science.nasa.gov/moon/eclipses/).
+
+### Partial lunar eclipse
+
+A partial lunar eclipse occurs when only part of the Moon enters Earth’s umbra. One part of the Moon becomes dark while the other part remains illuminated.
+
+### Penumbral lunar eclipse
+
+A penumbral lunar eclipse occurs when the Moon passes through the lighter outer region of Earth’s shadow. The Moon becomes slightly darker, and the event may be difficult to observe.
+
+## 7.3 Why eclipses do not happen every month
+
+The Moon’s orbit is tilted relative to Earth’s orbit around the Sun. Therefore, during most new moons and full moons, the three bodies are not aligned precisely enough to produce an eclipse.
+
+Eclipses occur when the Moon is near one of the two points where its orbit crosses Earth’s orbital plane. These points are called orbital nodes. Periods when eclipses are possible are called eclipse seasons.
+
+## 7.4 Eclipse safety
+
+Looking directly at the Sun can damage the eyes permanently. Ordinary sunglasses do not provide adequate protection. A solar eclipse should be observed only with certified solar-viewing glasses or through a safe indirect projection method.
+
+A lunar eclipse is safe to view with the naked eye because the Moon is reflecting sunlight rather than emitting intense light.
+
+---
+
+# 8. Formation of Tides in the Sea
+
+## 8.1 Definition of tides
+
+Tides are the regular rise and fall of ocean and sea levels. Tides are produced mainly by the gravitational forces of the Moon and Sun, together with Earth’s rotation and the shape of ocean basins.
+
+The Moon has the greater influence because it is much closer to Earth, even though the Sun is much more massive [NOAA, *Tides*](https://www.noaa.gov/education/resource-collections/ocean-coasts/tides).
+
+## 8.2 The Moon’s gravitational pull
+
+The Moon’s gravity pulls on Earth. It pulls most strongly on the side of Earth closest to the Moon and less strongly on the side farthest from the Moon.
+
+This difference in gravitational strength is called the tidal force.
+
+The tidal force causes ocean water to form a bulge on the side of Earth facing the Moon. This produces one high tide.
+
+## 8.3 The second tidal bulge
+
+A second tidal bulge forms on the opposite side of Earth. This occurs because Earth and the Moon revolve around a common center of mass. The motion of the Earth–Moon system produces an outward tendency on the far side of Earth.
+
+Thus, in a simplified model, there are two tidal bulges:
+
+- One facing the Moon
+- One opposite the Moon
+
+Areas between the bulges experience lower water levels and are associated with low tide.
+
+## 8.4 Earth’s rotation and tidal cycles
+
+As Earth rotates, coastlines pass through the tidal bulges. A coastal location therefore commonly experiences two high tides and two low tides during one lunar day.
+
+A lunar day is approximately 24 hours and 50 minutes because the Moon moves forward in its orbit while Earth rotates.
+
+In many places:
+
+- High tides occur about 12 hours and 25 minutes apart.
+- The time of high tide becomes approximately 50 minutes later each day.
+
+However, actual tides vary according to local coastline shape, sea depth, ocean currents, and weather.
+
+## 8.5 Spring tides
+
+Spring tides occur when the Sun, Earth, and Moon are approximately aligned during a new moon or full moon.
+
+The alignment is approximately:
+
+- New moon: Sun — Moon — Earth
+- Full moon: Sun — Earth — Moon
+
+The gravitational effects of the Sun and Moon reinforce each other. As a result:
+
+- High tides become higher.
+- Low tides become lower.
+- The difference between high and low tide becomes larger.
+
+Spring tides occur twice during each lunar month. The name “spring tide” refers to water springing upward and is not related to the spring season [NOAA, *What Are Spring and Neap Tides?*](https://oceanservice.noaa.gov/facts/springtide.html).
+
+## 8.6 Neap tides
+
+Neap tides occur during the first-quarter and last-quarter phases of the Moon. At these times, the Sun and Moon are approximately at right angles relative to Earth.
+
+The gravitational effects of the Sun and Moon partly oppose each other. Therefore:
+
+- High tides are lower.
+- Low tides are higher.
+- The tidal range is smaller.
+
+Neap tides occur approximately seven days after a spring tide.
+
+## 8.7 Local influences on tides
+
+The simple model of two tidal bulges does not perfectly describe every coastline. Actual tides are influenced by:
+
+- Shape and size of bays
+- Depth of the ocean
+- Shape of the sea floor
+- Position of continents
+- Ocean currents
+- Wind direction
+- Atmospheric pressure
+- Earth’s rotation
+- Distance between the Moon and Earth
+
+A narrow bay may have a much larger tidal range than an open coast because water is forced into a smaller area. Strong winds and storms can also raise sea level above the predicted astronomical tide.
+
+## 8.8 Importance of tides
+
+Tides are important for both humans and ecosystems. They:
+
+- Support coastal plants and animals.
+- Move nutrients through estuaries and tidal wetlands.
+- Affect fishing and marine transportation.
+- Influence harbor operations.
+- Expose coastal habitats during low tide.
+- Help scientists study ocean circulation.
+- Provide a possible source of renewable tidal energy.
+
+---
+
+# 9. Relationship Among the Five Phenomena
+
+The five topics in this paper are connected by the movements and forces of the Earth–Moon–Sun system.
+
+Earth’s rotation causes day and night and influences winds, ocean currents, and tides. Earth’s tilted axis and revolution around the Sun affect seasons and the amount of solar energy received in different regions. Unequal solar heating produces weather.
+
+The Moon’s rotation and revolution produce the phases of the Moon. The full moon is important because it is the phase required for a lunar eclipse and one of the two phases associated with spring tides. The new moon is required for a solar eclipse and is also associated with spring tides.
+
+Eclipses require precise alignment, while tides occur regularly because gravitational forces act continuously. This shows that some phenomena require rare geometric arrangements, whereas others result from permanent forces operating throughout the Earth–Moon–Sun system.
+
+---
+
+# 10. Conclusion
+
+Day and night, weather changes, Moon phases, eclipses, and tides are natural results of Earth’s motion, the Moon’s motion, sunlight, gravity, and atmospheric and oceanic processes.
+
+Day and night occur because Earth rotates on its axis. The side facing the Sun experiences daylight, while the opposite side experiences night. Earth’s tilted axis and revolution around the Sun also affect the length of days and nights during the year.
+
+Weather changes because solar energy is distributed unevenly across Earth. This uneven heating produces differences in temperature and air pressure, causing winds, clouds, evaporation, precipitation, and storms. The water cycle continuously transfers water between Earth’s surface and atmosphere.
+
+The Moon rotates once for every orbit it completes around Earth. This synchronous rotation causes the same side of the Moon to face Earth. A full moon occurs when the Moon’s Earth-facing side is fully illuminated by sunlight.
+
+Solar and lunar eclipses occur when the Sun, Earth, and Moon become aligned. A solar eclipse occurs when the Moon blocks sunlight from reaching Earth, while a lunar eclipse occurs when Earth’s shadow falls on the Moon. Eclipses do not happen every month because the Moon’s orbit is tilted.
+
+Tides are mainly caused by the Moon’s gravity, with additional influence from the Sun. The gravitational forces produce tidal bulges, while Earth’s rotation causes coastal areas to move through regions of high and low water. Spring tides occur during full and new moons, while neap tides occur during the first- and last-quarter phases.
+
+Together, these phenomena demonstrate that Earth is part of a connected astronomical system. Studying them helps explain the regular patterns observed in the sky, atmosphere, and oceans and strengthens our understanding of the physical laws governing our planet.
+
+---
+
+## References
+
+1. National Aeronautics and Space Administration. “What Is Earth?” NASA.  
+   https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth/
+
+2. National Aeronautics and Space Administration. “Climate and Earth’s Energy Budget.” NASA Science.  
+   https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/
+
+3. National Aeronautics and Space Administration. “What Is Earth’s Atmosphere?” NASA.  
+   https://www.nasa.gov/general/what-is-earths-atmosphere/
+
+4. National Aeronautics and Space Administration. “The Water Cycle.” NASA Science.  
+   https://science.nasa.gov/earth/earth-observatory/the-water-cycle/
+
+5. National Oceanic and Atmospheric Administration. “Weather and Atmosphere.” NOAA.  
+   https://www.noaa.gov/education/resource-collections/weather-atmosphere
+
+6. National Aeronautics and Space Administration. “Moon Facts.” NASA Science.  
+   https://science.nasa.gov/moon/facts/
+
+7. National Aeronautics and Space Administration. “Moon Phases.” NASA Science.  
+   https://science.nasa.gov/moon/moon-phases/
+
+8. National Aeronautics and Space Administration. “Why Do Eclipses Happen?” NASA Science.  
+   https://science.nasa.gov/eclipses/geometry/
+
+9. National Aeronautics and Space Administration. “Eclipses and the Moon.” NASA Science.  
+   https://science.nasa.gov/moon/eclipses/
+
+10. National Oceanic and Atmospheric Administration. “Tides.” NOAA.  
+    https://www.noaa.gov/education/resource-collections/ocean-coasts/tides
+
+11. National Oceanic and Atmospheric Administration. “What Are Spring and Neap Tides?” NOAA Ocean Service.  
+    https://oceanservice.noaa.gov/facts/springtide.html
+
+**Accessed:** 9 December 2026

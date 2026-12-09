@@ -12,4 +12,7 @@ This repository holds an evidence explainer and a review paper on the rotation o
 - [Formation-of-Earth-Sun-Moon-Universe-Urdu.docx](Formation-of-Earth-Sun-Moon-Universe-Urdu.docx) / [.pdf](Formation-of-Earth-Sun-Moon-Universe-Urdu.pdf) / [.md](Formation-of-Earth-Sun-Moon-Universe-Urdu.md): Urdu translation of the formation paper
 - [Formation-of-the-Planets.docx](Formation-of-the-Planets.docx) / [.pdf](Formation-of-the-Planets.pdf) / [.md](Formation-of-the-Planets.md): separate review paper on how the planets formed, in the Solar System and around other stars
 - [Formation-of-the-Planets-Urdu.docx](Formation-of-the-Planets-Urdu.docx) / [.pdf](Formation-of-the-Planets-Urdu.pdf) / [.md](Formation-of-the-Planets-Urdu.md): Urdu translation of the planets paper
+- [Formation-of-the-Stars.docx](Formation-of-the-Stars.docx) / [.pdf](Formation-of-the-Stars.pdf) / [.md](Formation-of-the-Stars.md): separate review paper on how stars form, from molecular clouds to the start of hydrogen fusion
+- [Formation-of-the-Stars-Urdu.docx](Formation-of-the-Stars-Urdu.docx) / [.pdf](Formation-of-the-Stars-Urdu.pdf) / [.md](Formation-of-the-Stars-Urdu.md): Urdu translation of the stars paper
+- [Formation-of-the-Stars-Arabic.docx](Formation-of-the-Stars-Arabic.docx) / [.pdf](Formation-of-the-Stars-Arabic.pdf) / [.md](Formation-of-the-Stars-Arabic.md): Arabic translation of the stars paper
 - [fonts/](fonts/): Noto Nastaliq Urdu font (SIL Open Font License), needed to view the Urdu Word file

@@ -1,0 +1,151 @@
+---
+title: "Could the Moon Fall onto the Earth? Tides, Orbital Decay and the Future of the Earth–Moon System"
+author: "Rajab Baig"
+date: "11 December 2026"
+---
+
+## Abstract
+
+This paper asks whether the Moon could fall onto the Earth. It is the eighteenth paper in a series, after reviews of the rotation of celestial bodies [1], the formation of the Earth, the Sun, the Moon and the universe [2], the planets [3], the stars [4], the galaxies [5], black holes [6], nebulae [7], comets [8], asteroids [9], moons [10], rings [11], dwarf planets [12] and exoplanets [13], a paper on the evidence for motion [14], a paper testing six conclusions on orbits, spin and tides [15], a paper on spin, speed and distance [16] and a paper on whether the Moon could fall into the Sun [17]. The Moon does not fall onto the Earth today because it moves sideways at about 1 kilometre per second, which turns its fall into an orbit, and because, unlike a low satellite, it meets no air to slow it. It is in fact moving away from the Earth by about 3.8 centimetres a year. The reason is tidal: the Earth spins faster than the Moon orbits, so the Earth carries its tidal bulges slightly ahead of the Moon, and their pull speeds the Moon up and lifts it into a higher orbit. Moons that orbit faster than their planet spins, such as Phobos at Mars, or that orbit backwards, such as Triton at Neptune, are drawn inward instead, and are expected to be destroyed. If the Moon suddenly lost its orbital speed it would fall toward the Earth in about 4.8 days, but it would not arrive whole: at about 18,000 kilometres from the Earth's centre, the Roche limit, the Earth's tides would tear it apart, and much of the debris would fall onto the Earth. No natural process can bring this about. In principle the Moon could begin to spiral inward after some 50 billion years, once the Earth's day had become as long as the month and the Sun's tides continued to slow the Earth, but the Sun will become a red giant long before then. The Moon will therefore almost certainly never fall onto the Earth.
+
+## 1. Introduction
+
+The previous paper of this series showed that the Moon cannot fall into the Sun except, perhaps, when the Sun becomes a red giant [17]. The natural companion question is whether the Moon could fall onto the Earth, which pulls on it directly and is much closer.
+
+Two facts make the question worth asking. Artificial satellites in low orbits do fall back to the Earth, and some moons in the Solar System are known to be spiralling slowly toward their planets. Section 2 describes the method. Section 3 explains why the Moon does not fall today, and Section 4 why it is in fact moving away. Section 5 describes moons that are falling inward. Section 6 examines what would happen if the Moon lost its orbital speed, and Section 7 the distant future of the Earth–Moon system. Section 8 discusses the results, Section 9 gives the limitations and Section 10 the conclusion.
+
+## 2. Methods
+
+This is a narrative explanatory paper. Its arguments rest on Newton's laws of motion and gravity [18], on the theory of tides developed by George Darwin and later workers [19], [25], on the theory of the Roche limit [20], and on published measurements and models of the Earth–Moon system and of other moons [21]–[24], [26]–[29]. Simple calculations use standard values, including the Earth–Moon distance of about 384,400 kilometres. Results are rounded, and values without a reference are standard ones that were not separately checked for this paper.
+
+## 3. Why the Moon does not fall today
+
+### 3.1 Falling and missing
+
+The Earth's gravity pulls the Moon toward the Earth all the time, and in that sense the Moon is always falling. But it also moves sideways at about 1 kilometre per second, so that by the time it has fallen a little, the Earth's surface has curved away beneath it, and it keeps missing [15], [16]. Its path is therefore bent into an orbit around the Earth instead of a fall onto it. This is the same principle that keeps the Earth in orbit around the Sun [15] and the Moon in orbit around the Sun together with the Earth [17].
+
+### 3.2 No air to slow it
+
+Artificial satellites in low orbits, a few hundred kilometres above the ground, do eventually fall. The reason is the Earth's upper atmosphere: thin as it is at those heights, it drags on a satellite, slowly removing its sideways speed, so that the satellite sinks lower, meets denser air and finally burns up or falls. The Moon orbits far beyond the atmosphere, where this drag is absent. Nothing in its surroundings removes its orbital speed.
+
+## 4. The Moon is moving away
+
+### 4.1 The measurement
+
+Since 1969 laser pulses have been fired at reflectors left on the Moon by the Apollo astronauts and by Soviet landers, and their return timed. These measurements give the distance to the Moon to within millimetres and show that it is increasing by about **3.8 centimetres a year** [14], [21]. Far from falling, the Moon is slowly receding.
+
+### 4.2 The cause: tidal bulges carried ahead
+
+The Moon raises two tidal bulges on the Earth, in the oceans and to a lesser extent in the solid rock, one facing the Moon and one on the far side [15]. The Earth spins once a day, while the Moon takes 27.3 days to complete an orbit, so the Earth spins much faster than the Moon goes around it. Because the Earth's material takes a little time to respond, the spinning Earth carries its bulges slightly ahead of the line to the Moon [19], [25].
+
+The gravity of the nearer bulge, now slightly ahead of the Moon, pulls the Moon forward along its orbit. A small forward pull speeds the Moon up, and a moon that gains orbital energy rises into a higher, wider orbit. In return, the Moon pulls back on the bulge, acting as a brake on the Earth's spin. The Earth's day is therefore slowly lengthening, by about 1.8 milliseconds per century over the last few thousand years [29], and the spin that the Earth loses is gained by the Moon's orbit [21].
+
+The present rate of recession is higher than the average over the Earth's history, because the shapes of today's ocean basins happen to respond strongly to the tide [22]. Over billions of years the Moon has moved out from an orbit only a few tens of thousands of kilometres from the Earth, where it formed after a giant impact [2], [26], to its present distance.
+
+### 4.3 The rule: synchronous orbit
+
+These results can be summarised in a simple rule [25]. For every planet there is a distance, called the **synchronous orbit**, at which a moon would go around the planet in exactly the time the planet takes to spin once. For the Earth this is about 42,000 kilometres from the centre, where geostationary communication satellites are placed.
+
+- A moon that orbits in the same direction as the planet spins and lies **outside** the synchronous orbit orbits more slowly than the planet spins. The tidal bulges run ahead of it and it moves **outward**.
+- A moon that lies **inside** the synchronous orbit orbits faster than the planet spins. The bulges lag behind it, pull it back, and it moves **inward**.
+- A moon that orbits **backward**, against the planet's spin, is always slowed by the bulges and moves **inward** wherever it is.
+
+The Moon, at 384,400 kilometres and orbiting in the same direction as the Earth spins, lies far outside the Earth's synchronous orbit. It is therefore moving outward.
+
+## 5. Moons that are falling toward their planets
+
+Two moons in the Solar System show what happens when the rule works the other way.
+
+**Phobos**, the larger moon of Mars, orbits only about 9,400 kilometres from the centre of Mars, well inside Mars's synchronous orbit of about 20,400 kilometres. It goes around Mars in about 7.7 hours, while Mars spins once in 24.6 hours. The tidal bulge that Phobos raises on Mars therefore lags behind it and pulls it back, and Phobos is sinking by about 1.8 metres per century. In some tens of millions of years it is expected to come so close to Mars that it will be torn apart, forming a ring around the planet, with much of its material eventually falling onto Mars [23], [11]. The smaller moon Deimos lies outside the synchronous orbit and is very slowly moving away.
+
+**Triton**, the large moon of Neptune, orbits backward, against Neptune's spin. The tides it raises always act to slow it, and it is expected to spiral slowly inward over billions of years until it, too, is destroyed [24], [10].
+
+| Moon | Planet | Situation | Expected fate |
+| --- | --- | --- | --- |
+| The Moon | Earth | Outside synchronous orbit; same direction as the Earth's spin | Moving outward by about 3.8 centimetres a year |
+| Phobos | Mars | Inside synchronous orbit | Spiralling inward; to be torn apart in tens of millions of years |
+| Deimos | Mars | Outside synchronous orbit | Moving very slowly outward |
+| Triton | Neptune | Orbits backward | Spiralling inward over billions of years |
+
+## 6. If the Moon lost its orbital speed
+
+### 6.1 The fall
+
+Suppose that the Moon suddenly lost its sideways speed. Nothing would balance the Earth's pull, and the Moon would fall straight toward the Earth. A straight fall can be treated as an extremely narrow orbit whose long axis equals the Moon's present distance; by Kepler's third law such an orbit takes about 0.35 of a month, and the fall is half of it, about **4.8 days**. The Moon would speed up throughout, and would reach about **11 kilometres per second** near the Earth's surface.
+
+### 6.2 The Roche limit: the Moon would not arrive whole
+
+The Moon would not reach the Earth intact. As it approached, the difference between the Earth's pull on its near side and on its far side, the Earth's tide on the Moon, would grow rapidly. At a certain distance this tidal stretching becomes stronger than the Moon's own gravity, which holds it together. This distance is called the **Roche limit**, after the French mathematician Édouard Roche, who calculated it in 1849 [20]. For a fluid body with the density of the Moon near the Earth it lies at about **18,000 kilometres** from the Earth's centre; for a rigid body it is somewhat smaller. Inside this distance the Moon would be torn apart into a swarm of fragments, which would spread into a ring around the Earth. Much of this debris would fall onto the Earth, with consequences catastrophic for life. The rings of Saturn and the expected fate of Phobos are examples of the same process [11], [23].
+
+### 6.3 Could anything stop the Moon?
+
+No natural process can remove the Moon's orbital speed. There is no friction in space, and the gravity of the Sun and the planets only disturbs the Moon's orbit slightly [17], [25]. To stop the Moon by a collision would require an impactor of very large mass: the energy needed to remove the Moon's speed of about 1 kilometre per second is about 4 × 10²⁸ joules, roughly a third of the energy that holds the Moon together by its own gravity, so such a collision would gravely damage the Moon in the process. No body of this size crosses the space between the Earth and the Moon in the present Solar System [9].
+
+## 7. The distant future of the Earth–Moon system
+
+### 7.1 Toward a locked state
+
+If the tides continue as they do today, the Earth's spin will keep slowing and the Moon will keep receding. The process ends when the Earth's day has become as long as the month. The Earth and the Moon would then always show the same face to each other, the Earth's tidal bulges would point straight at the Moon, and the outward drift would stop. Calculations put this state at a day and a month of roughly 47 of today's days, reached after something like 50 billion years [19], [25].
+
+### 7.2 A possible return
+
+Even then the Sun would continue to raise tides on the Earth and to slow its spin a little further. The Earth would then spin more slowly than the Moon orbits, so that, as for Phobos, the Earth's bulges would lag behind the Moon and pull it back. **In this far-future case, the Moon would begin to spiral inward**, and would eventually be torn apart at the Roche limit and fall onto the Earth as debris [25].
+
+### 7.3 Why this will not happen
+
+The timescale makes this future impossible to reach. The Sun will exhaust the hydrogen in its core and become a red giant in about 5 billion years, ten times sooner, and may then engulf both the Earth and the Moon [17], [28]. Long before that, in about a billion years, the slowly brightening Sun is expected to make the Earth too hot to keep liquid oceans [27]. Since the oceans provide most of the tidal braking today, their loss will greatly slow the Moon's recession and push the locked state still further into the future. **The Moon will therefore run out of time long before it could fall onto the Earth.**
+
+## 8. Discussion
+
+| Scenario | Does the Moon fall onto the Earth? | Reason |
+| --- | --- | --- |
+| Today | No | It moves sideways at about 1 kilometre per second, meets no air, and is moving away by about 3.8 centimetres a year |
+| A moon inside synchronous orbit or orbiting backward | Yes, by spiralling inward | The planet's tidal bulges lag behind and slow it; this applies to Phobos and Triton, not to our Moon |
+| The Moon suddenly loses its orbital speed | It falls in about 4.8 days, but is torn apart at about 18,000 kilometres | The Earth's tide overcomes the Moon's own gravity at the Roche limit; no natural process can cause this |
+| After about 50 billion years | In principle, by spiralling inward | The Sun's tides would slow the Earth below the Moon's orbital rate; but the Sun's red giant stage comes far sooner |
+
+The answer to the question "could the Moon fall onto the Earth?" thus has the same structure as the answer to "could the Moon fall into the Sun?" [17]. In both cases the Moon is held in orbit by its own sideways speed, and in both cases no natural process can remove that speed. The difference is that the Earth also exchanges motion with the Moon through the tides. At present this exchange works in the Moon's favour, because the Earth spins faster than the Moon orbits, and it pushes the Moon outward. Only if the Earth's spin fell below the Moon's orbital rate would the exchange reverse, and the Sun's life is too short for that to happen.
+
+The comparison with Phobos and Triton shows that the fate of a moon is decided not by the strength of its planet's gravity but by the relation between the planet's spin and the moon's orbit. The same tidal process that will destroy Phobos is the one that keeps our Moon slowly retreating.
+
+## 9. Limitations
+
+This paper uses simple estimates to explain established results. The figures for the far-future evolution of the Earth–Moon system, such as the time to reach the locked state and the length of the final day, come from simplified models in which the tides continue as at present; real tides depend on the changing shape of the oceans and are uncertain over long times [22], [25]. The figure of 18,000 kilometres for the Roche limit applies to a fluid body; a rigid Moon would break up somewhat closer. References other than the companion papers are standard sources from the literature and were not retrieved separately for this paper.
+
+## 10. Conclusion
+
+The Moon does not fall onto the Earth, because its sideways speed of about 1 kilometre per second turns its fall into an orbit and no air slows it. It is in fact moving away by about 3.8 centimetres a year, because the Earth spins faster than the Moon orbits and carries its tidal bulges ahead of the Moon, which pull it forward. Moons that orbit faster than their planet spins, such as Phobos, or that orbit backward, such as Triton, are drawn inward and will be destroyed, but our Moon is in neither situation. If the Moon suddenly lost its orbital speed it would fall in about 4.8 days and be torn apart at about 18,000 kilometres from the Earth, but no natural process can bring this about. In principle the Moon could begin to spiral inward after some 50 billion years, but the Sun will become a red giant long before then. The Moon will therefore almost certainly never fall onto the Earth.
+
+## References
+
+References are given in IEEE style. The companion papers are in this repository. Other sources are standard references from the literature and were not retrieved separately for this paper.
+
+1. R. Baig, "[Observational and experimental evidence for the rotation of Earth, the planets and the stars: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Rotation-Research-Paper.pdf)," 2026 (companion paper in this repository).
+2. R. Baig, "[The formation of the Earth, the Sun, the Moon and the universe: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-Earth-Sun-Moon-Universe.pdf)," 2026 (companion paper in this repository).
+3. R. Baig, "[The formation of the planets: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-the-Planets.pdf)," 2026 (companion paper in this repository).
+4. R. Baig, "[The formation of the stars: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-the-Stars.pdf)," 2026 (companion paper in this repository).
+5. R. Baig, "[The formation of the galaxies: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-the-Galaxies.pdf)," 2026 (companion paper in this repository).
+6. R. Baig, "[The formation of black holes: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-Black-Holes.pdf)," 2026 (companion paper in this repository).
+7. R. Baig, "[The formation of nebulae: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-Nebulae.pdf)," 2026 (companion paper in this repository).
+8. R. Baig, "[The formation of comets: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-Comets.pdf)," 2026 (companion paper in this repository).
+9. R. Baig, "[The formation of asteroids: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-Asteroids.pdf)," 2026 (companion paper in this repository).
+10. R. Baig, "[The formation of moons: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-Moons.pdf)," 2026 (companion paper in this repository).
+11. R. Baig, "[The formation of planetary rings: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-Rings.pdf)," 2026 (companion paper in this repository).
+12. R. Baig, "[The formation of dwarf planets: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-Dwarf-Planets.pdf)," 2026 (companion paper in this repository).
+13. R. Baig, "[The formation of exoplanets: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Formation-of-Exoplanets.pdf)," 2026 (companion paper in this repository).
+14. R. Baig, "[The evidence for the motion of the Earth, the Sun, the Moon and the planets: a review](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Evidence-for-Motion.pdf)," 2026 (companion paper in this repository).
+15. R. Baig, "[Orbits, spin and tides: six conclusions on the motions of stars, planets and moons, examined](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Orbits-Spin-and-Tides.pdf)," 2026 (companion paper in this repository).
+16. R. Baig, "[Spin, speed and distance: why bodies spin, how their motions and distances are measured, and how the Earth's motion can be shown from its surface](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Spin-Speed-and-Distance.pdf)," 2026 (companion paper in this repository).
+17. R. Baig, "[Could the Moon fall into the Sun? Gravity, orbital speed and the long-term fate of the Moon](https://github.com/rajab-rajab/ROTATION-OF-EARTH-AND-PLANETS/blob/main/Could-the-Moon-Fall-into-the-Sun.pdf)," 2026 (companion paper in this repository).
+18. I. Newton, *Philosophiæ Naturalis Principia Mathematica*, London: Royal Society, 1687.
+19. G. H. Darwin, "On the secular changes in the elements of the orbit of a satellite revolving about a tidally distorted planet," *Philosophical Transactions of the Royal Society of London*, vol. 171, pp. 713–891, 1880.
+20. É. Roche, "La figure d'une masse fluide soumise à l'attraction d'un point éloigné," *Mémoires de l'Académie des sciences de Montpellier*, vol. 1, pp. 243–262, 1849.
+21. J. O. Dickey *et al.*, "Lunar laser ranging: a continuing legacy of the Apollo program," *Science*, vol. 265, pp. 482–490, 1994.
+22. B. G. Bills and R. D. Ray, "Lunar orbital evolution: a synthesis of recent results," *Geophysical Research Letters*, vol. 26, pp. 3045–3048, 1999.
+23. B. A. Black and T. Mittal, "The demise of Phobos and development of a Martian ring system," *Nature Geoscience*, vol. 8, pp. 913–917, 2015.
+24. C. F. Chyba, D. G. Jankowski and P. D. Nicholson, "Tidal evolution in the Neptune–Triton system," *Astronomy & Astrophysics*, vol. 219, pp. L23–L26, 1989.
+25. C. D. Murray and S. F. Dermott, *Solar System Dynamics*, Cambridge: Cambridge University Press, 1999.
+26. R. M. Canup and E. Asphaug, "Origin of the Moon in a giant impact near the end of the Earth's formation," *Nature*, vol. 412, pp. 708–712, 2001.
+27. J. F. Kasting, "Runaway and moist greenhouse atmospheres and the evolution of Earth and Venus," *Icarus*, vol. 74, pp. 472–494, 1988.
+28. K.-P. Schröder and R. C. Smith, "Distant future of the Sun and Earth revisited," *Monthly Notices of the Royal Astronomical Society*, vol. 386, pp. 155–163, 2008.
+29. F. R. Stephenson, L. V. Morrison and C. Y. Hohenkerk, "Measurement of the Earth's rotation: 720 BC to AD 2015," *Proceedings of the Royal Society A*, vol. 472, 20160404, 2016.
